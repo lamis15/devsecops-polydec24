@@ -10,8 +10,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: checkout repository
+      - name: 📥 checkout repository
         uses: actions/checkout@v4
 
-      - name: displayy hello_world.txt
+      - name: 👋 displayy hello_world.txt
         run: cat hello_world.txt
