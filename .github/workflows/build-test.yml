@@ -24,3 +24,8 @@ jobs:
         
       - name: 🔍 Run SCA security audit
         run: npm audit
+      - name: 🔍 Run SAST with Bearer
+        uses: bearer/bearer-action@v2
+        with:
+          format: sarif
+          output: bearer-report.sarif
