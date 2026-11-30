@@ -13,14 +13,9 @@ jobs:
       - name: 📥 checkout repository
         uses: actions/checkout@v4
 
-      - name: 🟢 set up Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 22
-
-      - name: 📦 install dependencies
-        run: npm ci
-
+      - name: 📦  install dependencies
+        run: npm install
+          
       - name: 🏗️ build application
         run: npm run build
 
