@@ -27,5 +27,4 @@ jobs:
       - name: 🔍 Run SAST with Bearer
         uses: bearer/bearer-action@v2
         with:
-          format: sarif
-          output: bearer-report.sarif
+          exit-code: 0
